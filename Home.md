@@ -1,18 +1,18 @@
-* AWS Setup
-** EC2
-** RDS
+ - AWS Setup
+   - Route 53
+   - EC2
+      - Amazon Linux 2
+      - Apache
+      - PHP 7
+   - RDS
+      - Custom Parameter Groups
+ - Magneto 2 Install
+   - Composer
+   - Virtual Host
+   - Permissions
+   - Linux Users and Groups
+   - Git Setup
 
-Magento 2 Prereq Install
-LAMP Setup
-Magneto 2 Install
-
-
-Setup
-Magento 2
-PHP
-MySQL
-Apache
-Composer
 Docker
 Node.js
 Yarn
