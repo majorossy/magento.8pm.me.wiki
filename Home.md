@@ -12,10 +12,16 @@
    - Permissions
    - Linux Users and Groups
    - Git Setup
+- Docker
+- Node.js
+- Yarn
+- Brew
+- Grunt
+- NVM
 
-Docker
-Node.js
-Yarn
-Brew
-Grunt
-NVM
+
+* https://devdocs.magento.com/#/individual-contributors
+* https://github.com/magento/magento2
+
+
+
